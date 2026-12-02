@@ -130,7 +130,7 @@ Durante todo este proceso, cada alumno fue asignado a un tutor, quienes fueron v
     <tr style="background-color: #f9f9f9;">
       <td style="padding: 12px; border: 1px solid #ddd;">
         <strong>Josue Choqque Sarmiento</strong><br />
-        <em>Tema:</em> Macroeconomia y pobreza<br />
+        <em>Tema:</em> Macroeconomía y pobreza<br />
         <em>Universidad:</em> Nacional Mayor de San Marcos
       </td>
       <td style="padding: 12px; border: 1px solid #ddd;">

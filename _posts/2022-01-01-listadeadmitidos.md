@@ -10,7 +10,7 @@ Estamos muy contentos de presentar la primera cohorte de [**Ecomienza**](https:/
 
 **Seleccionados en la Cohorte Inaugural 2022**
 
-| Nro. | Nombres y Apellidos (ordenano por apellidos)                                                                     	     | Región                 |
+| Nro. | Nombres y Apellidos (ordenado por apellidos)                                                                     	     | Región                 |
 |--------|-----------------------------------------------------------------------------------|------------------------------------------------------------------------|
 | 1      | Ilenyd Bravo Guzman                                                               | Ayacucho                                                              |
 | 2      | Denys Aldair Casiano Inga                                                  | Amazonas                  |

@@ -5,7 +5,7 @@ author: econthaki
 categories: [Programas]
 image: assets/images/mentorias/2023-Mentorias_banner.png
 ---
-En este post queremos felicitar a todos nuestr@s alumn@s que participaron activamente en el programa de Mentorias y que desarrollaron presentaciones de sus propuestas de investigación de manera sobresaliente. Asimismo, resaltar la participacion de los mentees en 
+En este post queremos felicitar a todos nuestr@s alumn@s que participaron activamente en el programa de Mentorías y que desarrollaron presentaciones de sus propuestas de investigación de manera sobresaliente. Asimismo, resaltar la participación de los mentees en 
 
 <a href="https://limase.pe/summer-school-2024/web.php"  > Lima '24 Summer School in Economics> </a>
 
@@ -87,7 +87,7 @@ Gracias a investigadores del Seminario MAP: Sebastian Sotelo, Seba, Miguel Angel
 
 <table  border="0" border-style="none" align="center" style="width:150%">
 <tr>
-        <th colspan="1"> Mentees durante su participacion en "Lima '24 Summer School in Economics" </th> 
+        <th colspan="1"> Mentees durante su participación en "Lima '24 Summer School in Economics" </th> 
 </tr>  
 <tr>
     <td>  <br /><img src="{{ site.baseurl }}/assets/images/mentorias/fotos23/Inicio_Clases_LSE.jpeg" align=center border=0 height=400 width=400> </td>

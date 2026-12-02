@@ -13,7 +13,7 @@ output:
     
 ---
 
-Entrevista a Yeni Vasquez, graduada del primer programa de EcoMieza 22 y actual Asistente de Investigación en GRADE.
+Entrevista a Yeni Vasquez, graduada del primer programa de Ecomienza 22 y actual Asistente de Investigación en GRADE.
 
 <style>
 div.teal { background-color:#93d9d8; border-radius: 5px; padding: 20px;}
@@ -116,7 +116,7 @@ Y sobre todo que sean perseverantes, porque muchas veces van a sentir que no hay
 </strong>  
 </div>
 
-Ser parte de Encomienza fue una experiencia súper enriquecedora, no solo en la adquisición y solidificación de conceptos brindados por profesionales de excelente trayectoria; sino que también siento que fue el gran empujón que necesitaba para acceder a una vacante en GRADE. 
+Ser parte de Ecomienza fue una experiencia súper enriquecedora, no solo en la adquisición y solidificación de conceptos brindados por profesionales de excelente trayectoria; sino que también siento que fue el gran empujón que necesitaba para acceder a una vacante en GRADE. 
 
 El programa me brindó la oportunidad de conocer a mi mentor, quien me brindó confianza y me recomendó con la investigadora con quien actualmente trabajo. Además, pude elaborar mi propuesta de investigación, una pieza clave a la hora de mostrar un producto de mi autoría en una de las etapas de la convocatoria. Finalmente, el haber realizado el Mock interview un día antes me ayudó a mostrar confianza el día de la entrevista final.
 
