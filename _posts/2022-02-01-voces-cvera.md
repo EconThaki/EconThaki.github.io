@@ -31,7 +31,7 @@ Soy una mujer boliviana. Estudié el pregrado en Economía en la Universidad Cat
 
 <div class = "teal">
   <strong>  
-¿Cómo y cuándo te diste cuenta que querias hacer investigación en economía?
+¿Cómo y cuándo te diste cuenta que querías hacer investigación en economía?
 </strong>  
 </div>
 
@@ -53,7 +53,7 @@ Tuve la oportunidad de trabajar con grandes profesoras/es que me mostraron el ca
 </strong>  
 </div>
 
-En primer lugar, tuve unos meses para reflexionar si hacer un doctorado era el siguiente paso a nivel profesional. Entender las ventajas y los sacrifiios de este proceso es la mejor manera de llenarse de motivación cuando encuentras que la academia es lo tuyo. 
+En primer lugar, tuve unos meses para reflexionar si hacer un doctorado era el siguiente paso a nivel profesional. Entender las ventajas y los sacrificios de este proceso es la mejor manera de llenarse de motivación cuando encuentras que la academia es lo tuyo. 
 Posteriormente, planifiqué durante dos años el generar el presupuesto base para las aplicaciones, definir las fechas de los exámenes (GRE/TOEFL) y sus respectivos tiempos de estudio.También es necesario definir la lista de programas a aplicar, la coordinación alrededor de las cartas de recomendación, la preparación de los documentos, entre otros.
 
 <div class = "teal">
@@ -98,7 +98,7 @@ Un proceso en el que puedo no entender algo por horas (o días), pero en algún 
 
 <div class = "teal">
   <strong>  
-Nos podrias comentar sobre cómo ha evolucionado tu percepción sobre la academia desde que empezaste el PhD.
+Nos podrías comentar sobre cómo ha evolucionado tu percepción sobre la academia desde que empezaste el PhD.
 </strong>  
 </div>
 
@@ -148,7 +148,7 @@ La motivación fue que contamos con muy (muy) pocas colegas bolivianas con un do
 </font>
 </div>
 
-Sin embargo, después fui evolucionando la idea en que necesitamos a más mujeres haciendo investigación, tener más ejemplos femeninos para la siguientes generaciones de economistas bolivianas/latioamericanas. Así también comprendí que requeríamos tener una comunidad donde las mujeres en economía puedan compartir sus experiencias, sentir este espacio de colaboración y apoyo como suyo. Un 8 de marzo de 2021 escribí un tweet a varias compatriotas para discutir estas ideas y así fue como nació BOWEN.
+Sin embargo, después fui evolucionando la idea en que necesitamos a más mujeres haciendo investigación, tener más ejemplos femeninos para la siguientes generaciones de economistas bolivianas/latinoamericanas. Así también comprendí que requeríamos tener una comunidad donde las mujeres en economía puedan compartir sus experiencias, sentir este espacio de colaboración y apoyo como suyo. Un 8 de marzo de 2021 escribí un tweet a varias compatriotas para discutir estas ideas y así fue como nació BOWEN.
 
 <br>
 
@@ -175,7 +175,7 @@ Más espacios de colaboración entre colegas. Hay una dinámica bastante interes
 
 <div class = "teal">
   <strong>  
-Además de la academia, ¿en qué otra ocupación te gustaria trabajar?
+Además de la academia, ¿en qué otra ocupación te gustaría trabajar?
 </strong>  
 </div>
 
