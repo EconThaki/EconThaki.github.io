@@ -8,7 +8,7 @@ categories: [Entrevistas]
 image: assets/images/Entrevistas/cristhian_rosales.jpeg
 ---
 
-Entrevista a Cristhian Rosales-Castillo, estudiante de doctorado de Emory University.
+Entrevista a Cristhian Rosales-Castillo, estudiante de doctorado de Emory University. XD
 
 <style>
 div.teal { background-color:#93d9d8; border-radius: 5px; padding: 20px;}
