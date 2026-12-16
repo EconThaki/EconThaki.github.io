@@ -8,7 +8,7 @@ El programa de Fellowships busca fortalecer el desarrollo de jóvenes investigad
 
 Gracias al apoyo de nuestros donantes, este programa permitió que los fellows continuaran su formación académica mediante su vinculación directa con investigadores principales (PIs), con quienes trabajaron como asistentes de investigación en proyectos concretos. Esta experiencia les permitió aplicar sus conocimientos en entornos reales y dar sus primeros pasos en la academia.
 
-## Primera cohorte
+## Primera cohorte (2025)
 
 La primera cohorte estuvo conformada por tres fellows, cada uno emparejado individualmente con un investigador principal:
 

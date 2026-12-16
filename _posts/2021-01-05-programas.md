@@ -49,7 +49,7 @@ La tercera fase del programa consistirá en mentorías entre nuestra población 
 
 **4. Fellowships**
 
-La cuarta fase del programa consistirá en Fellowships. El programa de Fellowships busca fortalecer el desarrollo de jóvenes investigadores que previamente participaron en EconMienza, donde recibieron formación en herramientas clave para la investigación aplicada en economía y políticas públicas.
+La cuarta fase del programa consistirá en Fellowships. El programa de Fellowships busca fortalecer el desarrollo de jóvenes investigadores que previamente participaron en Ecomienza, donde recibieron formación en herramientas clave para la investigación aplicada en economía y políticas públicas.
 
 - [Link a la página de Fellowships](https://econthaki.github.io/fellowships)
 
